@@ -1,0 +1,24 @@
+.header{
+    background-color: rgb(45, 64, 88);
+    color: white;
+   
+}
+.table {
+     margin: 20px auto;
+     border-collapse: collapse; 
+     width: 80%; 
+     background: white; 
+}
+.th, td { 
+    border: 1px solid #999; 
+    padding: 8px; 
+    text-align: center; 
+}
+    
+.regist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+    padding: 40px;
+}
